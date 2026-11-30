@@ -704,6 +704,9 @@ h1 {
     margin: 1rem auto 1.5rem;
     border-radius: 18px;
 }
+.skillnav-card-image {
+    max-width: 380px;
+}
 .truckerpay-image {
     max-width: 400px;
 }
@@ -715,6 +718,53 @@ h1 {
 .family-history-image {
     max-width: 400px;
 }
+
+
+/* SkillNav AI Visual Gallery */
+
+.skillnav-visual-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.skillnav-visual {
+    margin: 0;
+    padding: 16px;
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(118, 84, 172, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(40, 52, 75, 0.08);
+}
+
+    .skillnav-visual img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+
+    .skillnav-visual figcaption {
+        padding-top: 14px;
+        color: var(--purple);
+        font-weight: 700;
+    }
+
+        .skillnav-visual figcaption p {
+            margin-top: 8px;
+            color: inherit;
+            font-weight: 400;
+            line-height: 1.7;
+            font-size: 0.95rem;
+        }
+
+@media (max-width: 750px) {
+    .skillnav-visual-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 
 /* CONTACT PAGE */
 
